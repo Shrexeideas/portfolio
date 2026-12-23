@@ -1,0 +1,6 @@
+{
+  "name": "Shreedha Gajawelly — Creative Studio",
+  "description": "A whimsical, interactive 3D creative studio celebrating photography, video editing, graphic design, AI & machine learning, game development, and creative experiments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
